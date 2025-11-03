@@ -6,7 +6,9 @@ A Model Context Protocol (MCP) server for HR operations built for use with Claud
 
 https://github.com/user-attachments/assets/4cb89115-daf2-4647-81d2-aadd9e0dd29e
 
-
+<a href="https://glama.ai/mcp/servers/@gabrielrojasnyc/hr-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@gabrielrojasnyc/hr-mcp-server/badge" alt="HR Server MCP server" />
+</a>
 
 ## Overview
 
